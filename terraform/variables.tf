@@ -5,11 +5,7 @@ variable "project_id" {
 
 variable "region" {
   type        = string
-  description =variable "github_organization" {
-  type        = string
-  description = "GitHub organization name"
-  default     = "your-org"
-}ion for resources"
+  description = "Region for resources"
 }
 
 variable "environment" {

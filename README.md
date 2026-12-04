@@ -136,9 +136,8 @@ terraform apply dev.tfplan
 
 ## Project status
 
-This is a school project, kept as it was delivered. No live environment is provided, and the code has these known limits:
+This is a school project, kept as it was delivered apart from a syntax fix in `terraform/variables.tf`. No live environment is provided, and the code has these known limits:
 
-- `terraform/variables.tf` has a corrupted `region` variable, so `terraform init` fails
 - the workflows target the original projects, the production identity is still `to_set`, and the `.tfvars` files they read are no longer in the repository
 - Workload Identity for the API pods is not enabled; the service account exists, but its binding is commented out
 - the API chart passes the database password as a plain environment variable and does not set `JWT_SECRET`
